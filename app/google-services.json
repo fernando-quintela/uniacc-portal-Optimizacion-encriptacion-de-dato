@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "319792757614",
+    "project_id": "uniacc-portal",
+    "storage_bucket": "uniacc-portal.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:319792757614:android:de45a0114238a1f88c5f7f",
+        "android_client_info": {
+          "package_name": "com.example.uniacc.portal"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyConNHcIEwU3X4HGCZWbyEJWO1G2wk0yN0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
